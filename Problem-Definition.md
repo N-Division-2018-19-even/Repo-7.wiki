@@ -12,7 +12,7 @@
 
 Sl.no | Question Such As  | Answer | This Question helps the designer to |
 -|-|-|-          
-1     | What the inputs which are to be sorted | Inputs are different kind of shape and color object|  
+1     | What are the inputs which to be sorted | Inputs are different kind of shape and color object|  
 2     | What are outputs are expected  | output is the sorted objects according to shape,size,and color|
 3     | Is the operation of the machine is manual or automatic| the operation of the machine is automatic|Establish client's objectives|
 4     |Is the machine is user friendly | Yes it is user friendly and portable|
