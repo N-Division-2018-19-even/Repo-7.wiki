@@ -11,5 +11,5 @@
 ## Questions:
 
 Sl.no | Question Such As  | Answer | This Question helps the designer to |
-
+-|-|-|-|          
 1     | what the inputs which are to be sorted | Inputs are different kind of shape and colour object|   
