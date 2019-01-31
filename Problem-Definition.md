@@ -1,4 +1,4 @@
-# Problem Definition:
+# Problem Definition: 📃 
 
 * Need Statement: Sorting Machine.
 
@@ -8,7 +8,7 @@
 
 * Users: Warehouse Workers.
 
-## Questions:
+## Questions: ❓ 
 
 Sl.no | Question Such As  | Answer | This Question helps the designer to |
 -|-|-|-          
@@ -23,3 +23,13 @@ Sl.no | Question Such As  | Answer | This Question helps the designer to |
 9     |What are the shapes and size it must detect| square and rectangle|
 10|Weather it must give the notification of completion of sorting?|Yes|
 11|Does it detect the weight of an object|Yes|Identify Functions
+
+### Observation from Lit Survey :🔍  
+No.|Observation|Requirements|
+---|-----------|------------|
+1|Based on the operation of machine is automatic.|The Operation of machine is automatic|
+2|Based on the cost of the machine.|Rupees 4000|
+3|Based on the number of objects it can sort.|It can sort maximum of one/two objects|
+4|Weight of the machine.|Uses light weight building materials (4Kg)|
+
+
