@@ -2,7 +2,7 @@
 
 * Need Statement: Sorting Machine.
 
-* Designers: Sanath.G (1454), Siddharth.A.Vankudre (1405), P.Akash (1436), Sanjeev Dastikopp (1456).
+* Designers:Siddharth.A.Vankudre (1405), Sanath.G (1454),  P.Akash (1436), Sanjeev Dastikopp (1456).
 
 * Clients:
 
@@ -27,9 +27,9 @@ Sl.no | Question Such As  | Answer | This Question helps the designer to |
 ### Observation from Lit Survey :🔍  
 No.|Observation|Requirements|
 ---|-----------|------------|
-1|Based on the operation of machine is automatic.|The Operation of machine is automatic|
+1|Based on the observation machine is automatic.|The Operation of machine is automatic|
 2|Based on the cost of the machine.|Rupees 4000|
-3|Based on the number of objects it can sort.|It can sort maximum of one/two objects|
+3|Based on the number of objects it can sort.|It can sort maximum of two/three different kinds of objects|
 4|Weight of the machine.|Uses light weight building materials (4Kg)|
 
 
