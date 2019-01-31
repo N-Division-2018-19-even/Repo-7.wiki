@@ -41,5 +41,20 @@ This type of sorting machines are used to sort materials according to their weig
 
 ## DIY Projects:
 
+1.Aurdino based colour sorting machine.[https://www.youtube.com/watch?v=pEQDG7iNwKY](https://www.youtube.com/watch?v=pEQDG7iNwKY)
+
+
+2.Aurdino based bottle cap separetor.[https://www.youtube.com/watch?v=rEB4m9nwtp0](https://www.youtube.com/watch?v=rEB4m9nwtp0)
+
+
+
+3.Automatic Waste segregation based on aurdino.[https://www.youtube.com/watch?v=0lSDWpmyxa8](https://www.youtube.com/watch?v=0lSDWpmyxa8)
+
+
+4.Arduino chip sorting machine with color recognition and robotic arm, Fischertechnik.[https://www.youtube.com/watch?v=w8j7vk2K2L0](https://www.youtube.com/watch?v=w8j7vk2K2L0)
+
+
+5.colour sorting machine.[https://www.youtube.com/watch?v=UIfIIIn6yOI](https://www.youtube.com/watch?v=UIfIIIn6yOI)
+
 
 
