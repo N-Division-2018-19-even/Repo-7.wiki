@@ -20,9 +20,8 @@ Sl.no | Question Such As  | Answer | This Question helps the designer to |
 6     |Maximum cost of the machine | maximum cost of the machine is 4000|
 7     |What will be the distance between the input and output| 2 to 3 meters| Identify constraints|
 8     |How many maximum number of objects it can sort |2 to 3 items at once |
-9     |What are the shapes and size it must detect| square and rectangle|
-10|Weather it must give the notification of completion of sorting?|Yes|
-11|Does it detect the weight of an object|Yes|Identify Functions
+9|Weather it must give the notification of completion of sorting?|Yes|
+10|Does it detect the weight of an object|Yes|Identify Functions
 
 ### Observation from Lit Survey :🔍  
 No.|Observation|Requirements|
