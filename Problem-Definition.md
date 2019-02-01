@@ -53,7 +53,7 @@ capacity|1|0|1|******|2
 2.Durability
 3.Capacity
 4.Cost efficient
-## Problem Definaion Version 1.1 📓 
+## Problem Definition Version 1.1 📓 
 Design a sorting machine which should operate automatically.the the machine should have a storage facility and must be durable
 
 ### Identify The Constrains 
