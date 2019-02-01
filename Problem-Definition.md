@@ -36,7 +36,8 @@ No.|Observation|Requirements|
 1. Machine should Operates automatically 
 2. Storage must be provided to store the objects.
 3. User above 15 age must be able to use the machine.
-4. Machine should of portable size. 
+4. Machine should of portable size.
+5. Machine should be user friendly. 
 
 ### 1.2 Prioritize the identified design objectives 🔢 
 
