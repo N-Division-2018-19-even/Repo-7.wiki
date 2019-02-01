@@ -12,31 +12,31 @@
 
 Sl.no | Question Such As  | Answer | This Question helps the designer to |
 -|-|-|-          
-1     | What are the inputs which to be sorted | Inputs are different kind of shape and color object|  
-2     | What are outputs are expected  | output is the sorted objects according to shape,size,and color|
-3     | Is the operation of the machine is manual or automatic| the operation of the machine is automatic|Establish client's objectives|
-4     |Is the machine is user friendly | Yes it is user friendly and portable|
-5     |What must be the size of the machine| economical size is preferred |
-6     |Maximum cost of the machine | maximum cost of the machine is 4000|
-7     |What will be the distance between the input and output| 2 to 3 meters| Identify constraints|
-8     |How many maximum number of objects it can sort |2 to 3 items at once |
-9|Weather it must give the notification of completion of sorting?|Yes|
-10|Does it detect the weight of an object|Yes|Identify Functions
+1     | What are the inputs which to be sorted | Objects of different colour|objectives
+2 |Machine should have conveyor belt or robotic arm to send sorted objects to container|conveyor belt|objective
+3     | People of what age are going to use the machine. |User above 15 age must be able to use the machine |objectives
+4     | Is the operation of the machine is manual or automatic| the operation of the machine is automatic|objectives|
+5     |Is the machine is user friendly | Yes it should be user friendly |Objective
+6     |What must be the size of the machine| economical size is preferred in the range of 2 * 2 * 2 ft|constraints 
+7     |Maximum cost of the machine | maximum cost of the machine is 4000|Constraints
+8    |What is maximum number of objects it can sort |2 to 3 items  |constraints
+9|Whether it must give the notification of completion of sorting?|Yes|Functions
+10|whether the sorted objects should be place in the assigned containers?|Yes|Function
 
 ### Observation from Lit Survey :🔍  
 No.|Observation|Requirements|
 ---|-----------|------------|
-1|Based on the observation machine is automatic.|The Operation of machine is automatic|
-2|Based on the cost of the machine.|Rupees 4000|
-3|Based on the number of objects it can sort.|It can sort maximum of two/three different kinds of objects|
-4|Weight of the machine.|Uses light weight building materials (4Kg)|
+1|Based on the observation of existing machines, machine should work automatically.|The Operation of machine is automatic|
+2|Based on the number of objects it can sort.|It should sort maximum of two/three different kinds of objects|
+3|Weight of the machine.|Uses light weight building materials (4Kg)|
+4|Based on the observation of existing machines,colour sensing components should be used|colour sensing components(CCD sensors)
 
 
 ## Identify client's objectives
-1. Operates automatically
-2. Durability 
-3. Capacity
-4. Cost efficient
+1. Machine should Operates automatically 
+2. Storage must be provided to store the objects.
+3. User above 15 age must be able to use the machine.
+4. Machine should of portable size. 
 
 ### 1.2 Prioritize the identified design objectives 🔢 
 
@@ -49,29 +49,37 @@ capacity|1|0|0|******|1
 
 ### Rank the objective in order of decreasing value of importance and the list is:
 1.Operates automatically
-2.Durability
-3.Capacity
-4.Cost efficient
+2.Capacity
+3.Cost efficient
+
 ## Problem Definition Version 1.1 📓 
-Design a sorting machine which should operate automatically.the the machine should have a storage facility and must be durable
+
+Design a user friendly sorting machine which should operate automatically.The machine should have a storage facility and must be durable.Machine should be handled by users above age 15,with a conveyor belt to move the objects.
 
 ### Identify The Constrains 
-* It must detect the object with different colors or shape or size 
 * The project cost must not exceed Rs 4000/-
 * Machine should adjust within size of 2 * 2 * 2 square feet
+* Weight of the machine should be less than 4kg.
+* Machine should have the capacity to store minimum 4-5 objects to be sorted.
+
    
 ## Problem Definition Version 1.2
 
-Design a sorting machine which should operate automatically.the the machine should have a storage facility and must be durable, the machine should identify the object according to the size,shape or color and the project must cost within Rs 4000/-
+Design a sorting machine which should operate automatically.the the machine should have a storage facility,Machine should be handled by users above age 15,with a conveyor belt to move the objects,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted.
 
 ### Establish Functions 
 
-* Machine should detect weight of an object 
-* Machine must give notification after completion of sorting 
+
+* Sensing color of the objects.
+* Sorting of the material based on color.  
+* Machine must give notification after completion of sorting.
+* After sorting objects based on colour are placed in respective assigned container.
+* Notify if the output storage container is full.
       
 ## Problem Definition Version 1.3
 
-Design a sorting machine which should operate automatically.the the machine should have a storage facility and must be durable, the machine should identify the object according to the size,shape or color and the project must cost within Rs 4000/-. The machine should identify the weight of an object and should notify after completion of sorting.
+Design a sorting machine which should operate automatically.the the machine should have a storage facility.Machine should be handled by users above age 15,with a conveyor belt to move the objects,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted.After the sorting process is completed,the object must go in to the assigned container and give the notification once the entire process is completed also notify if the output storage container is full.
 
+ 
 
 
