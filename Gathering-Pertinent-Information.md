@@ -51,9 +51,7 @@ This type of sorting machines are used to sort materials according to their weig
 
 3.Automatic Waste segregation based on aurdino.[https://www.youtube.com/watch?v=0lSDWpmyxa8](https://www.youtube.com/watch?v=0lSDWpmyxa8)
 
-
 4. Arduino chip sorting machine with color recognition and robotic arm, Fischertechnik.[https://www.youtube.com/watch?v=w8j7vk2K2L0](https://www.youtube.com/watch?v=w8j7vk2K2L0)
-
 
 5. color sorting machine.[https://www.youtube.com/watch?v=UIfIIIn6yOI](https://www.youtube.com/watch?v=UIfIIIn6yOI)
 
