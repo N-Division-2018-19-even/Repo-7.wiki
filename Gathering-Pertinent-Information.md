@@ -66,7 +66,7 @@ Sl.No|Components or parts used| Mechanism / working Principle Identifed| links
 5|D.C.Battery| Power Supply |
 6|D.C Motors|           |
 7|Gripper |Holds the object properly 
-8|Sensors| Detects the colour of the object(CCD) |  |
+8|Sensors| Detects the colour of the object |  |
 9|Wires |   |    |  |
 10|weight sensors| Detects the weight of the object|   |
 
