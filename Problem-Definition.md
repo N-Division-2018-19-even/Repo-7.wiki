@@ -59,7 +59,7 @@ Design a sorting machine which should operate automatically.the the machine shou
 ### Identify The Constrains 
 * It must detect the object with different colors or shape or size 
 * The project cost must not exceed Rs 4000/-
-* Machine should adjust within size of 2*2*2 square feet
+* Machine should adjust within size of 2 * 2 * 2 square feet
    
 ## Problem Definition Version 1.2
 
