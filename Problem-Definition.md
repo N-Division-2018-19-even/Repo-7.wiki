@@ -61,11 +61,12 @@ Design a user friendly sorting machine which should operate automatically.The ma
 * Machine should adjust within size of 2 * 2 * 2 square feet
 * Weight of the machine should be less than 4kg.
 * Machine should have the capacity to store minimum 4-5 objects to be sorted.
+*objects to sorted should be less than 2 sq cm.
 
    
 ## Problem Definition Version 1.2
 
-Design a sorting machine which should operate automatically.the the machine should have a storage facility,Machine should be handled by users above age 15,with a conveyor belt to move the objects,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted.
+Design a sorting machine which should operate automatically.the the machine should have a storage facility,Machine should be handled by users above age 15,with a conveyor belt to move the objects,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted,objects to sorted should be less than 2 sq cm..
 
 ### Establish Functions 
 
