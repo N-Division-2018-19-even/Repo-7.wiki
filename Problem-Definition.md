@@ -46,7 +46,7 @@ Objectives| cost efficient | operates automatically | durability | capacity | sc
 cost efficient | ******|0|0|1|1
 operates automatically|1|******|0|1|2
 durability|1|1|******|0|2
-capacity|1|0|0|******|2 
+capacity|1|0|0|******|1 
 
 ### Rank the objective in order of decreasing value of importance and the list is:
 1.Operates automatically
