@@ -14,15 +14,14 @@ Sl.no | Question Such As  | Answer | This Question helps the designer to |
 -|-|-|-          
 1     | What the sorting machine should do | Sort objects based on different colour|objectives
 2 |Does the system should have storage facility for sorted objects|Yes| objective
-3     | People of what age are going to use the machine. |User above 15 age must be able to use the machine |objectives
+3     | People of what age are going to use the machine. |User above 15 age must be able to use the machine/ User friendly |objectives
 4     | Is the operation of the machine is manual or automatic| the operation of the machine is automatic|objectives|
-5     |Is the machine is user friendly | Yes it should be user friendly |Objective
-6     |What must be the size of the machine| economical size is preferred in the range of 2 * 2 * 2 ft|constraints 
-7     |Maximum cost of the machine | maximum cost of the machine is 4000|Constraints
-8     |What is the size of the object that has to be sorted|2 sq.cm|constraints
-9    |What is maximum number of objects it can sort |2 to 3 items  |constraints
-10|Whether it must give the notification of completion of sorting?|Yes|Functions
-11|whether the sorted objects should be place in the assigned containers?|Yes|Function
+5  |What must be the size of the machine| economical size is preferred in the range of 2 * 2 * 2 ft|constraints 
+ 6  |Maximum cost of the machine | maximum cost of the machine is 4000|Constraints
+7   |What is the size of the object that has to be sorted|2 sq.cm|constraints
+ 8 |What is maximum number of objects it can sort |2 to 3 items  |constraints
+9|Whether it must give the notification of completion of sorting?|Yes|Functions
+10|whether the sorted objects should be place in the assigned containers?|Yes|Function
 
 ### Observation from Lit Survey :🔍  
 No.|Observation|Requirements|
@@ -36,22 +35,21 @@ No.|Observation|Requirements|
 ## Identify client's objectives
 1. Machine should Operate automatically 
 2. Storage must be provided to store the objects.
-3. User above 15 age must be able to use the machine.
-4. Machine should of portable size.
-5. Machine should be user friendly. 
+3. Machine should of portable 
+4. Machine should be user friendly. 
 
 ### 1.2 Prioritize the identified design objectives 🔢 
 
-Objectives| cost efficient | operates automatically | durability | capacity | score|
+Objectives| cost efficient | operates automatically |User friendly| score|
 -|-|-|-|-|-|
-cost efficient | ******|0|0|1|1
-operates automatically|1|******|0|1|2
-durability|1|1|******|0|2
-capacity|1|0|0|******|1 
+cost efficient | ******| 0 |0 |0
+operates automatically| 1 |******| 1 | 2
+User friendly | 1 | 0 |******|1
+ 
 
 ### Rank the objective in order of decreasing value of importance and the list is:
 1.Operates automatically
-2.Capacity
+2.User freindly
 3.Cost efficient
 
 ## Problem Definition Version 1.1 📓 
