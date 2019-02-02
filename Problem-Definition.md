@@ -12,7 +12,7 @@
 
 Sl.no | Question Such As  | Answer | This Question helps the designer to |
 -|-|-|-          
-1     | What the sorting machine should do | Sort objects of different colour|objectives
+1     | What the sorting machine should do | Sort objects based on different colour|objectives
 2 |Does the system should have storage facility for sorted objects|Yes| objective
 3     | People of what age are going to use the machine. |User above 15 age must be able to use the machine |objectives
 4     | Is the operation of the machine is manual or automatic| the operation of the machine is automatic|objectives|
