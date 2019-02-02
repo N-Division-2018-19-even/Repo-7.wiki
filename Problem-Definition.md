@@ -41,7 +41,7 @@ No.|Observation|Requirements|
 ### 1.2 Prioritize the identified design objectives 🔢 
 
 Objectives| cost efficient | operates automatically |User friendly| score|
--|-|-|-|-|-|
+-|-|-|-|-
 cost efficient | ******| 0 |0 |0
 operates automatically| 1 |******| 1 | 2
 User friendly | 1 | 0 |******|1
