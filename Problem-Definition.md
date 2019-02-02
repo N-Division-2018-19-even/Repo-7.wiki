@@ -12,16 +12,17 @@
 
 Sl.no | Question Such As  | Answer | This Question helps the designer to |
 -|-|-|-          
-1     | What are the inputs which to be sorted | Objects of different colour|objectives
-2 |Machine should have conveyor belt or robotic arm to send sorted objects to container|conveyor belt|objective
+1     | What the sorting machine should do | Sort objects of different colour|objectives
+2 |Does the system should have storage facility for sorted objects|Yes| objective
 3     | People of what age are going to use the machine. |User above 15 age must be able to use the machine |objectives
 4     | Is the operation of the machine is manual or automatic| the operation of the machine is automatic|objectives|
 5     |Is the machine is user friendly | Yes it should be user friendly |Objective
 6     |What must be the size of the machine| economical size is preferred in the range of 2 * 2 * 2 ft|constraints 
 7     |Maximum cost of the machine | maximum cost of the machine is 4000|Constraints
-8    |What is maximum number of objects it can sort |2 to 3 items  |constraints
-9|Whether it must give the notification of completion of sorting?|Yes|Functions
-10|whether the sorted objects should be place in the assigned containers?|Yes|Function
+8     |What is the size of the object that has to be sorted|2 sq.cm|constraints
+9    |What is maximum number of objects it can sort |2 to 3 items  |constraints
+10|Whether it must give the notification of completion of sorting?|Yes|Functions
+11|whether the sorted objects should be place in the assigned containers?|Yes|Function
 
 ### Observation from Lit Survey :🔍  
 No.|Observation|Requirements|
@@ -33,7 +34,7 @@ No.|Observation|Requirements|
 
 
 ## Identify client's objectives
-1. Machine should Operates automatically 
+1. Machine should Operate automatically 
 2. Storage must be provided to store the objects.
 3. User above 15 age must be able to use the machine.
 4. Machine should of portable size.
@@ -57,12 +58,12 @@ capacity|1|0|0|******|1
 
 Design a user friendly sorting machine which should operate automatically.The machine should have a storage facility and must be durable.Machine should be handled by users above age 15,with a conveyor belt to move the objects.
 
-### Identify The Constrains 
-* The project cost must not exceed Rs 4000/-
-* Machine should adjust within size of 2 * 2 * 2 square feet
+### Identify The Constraints 
+* The cost of the machine should be less rhan Rs 4000/-
+* Machine should be the approximate size of 2 * 2 * 2 square feet
 * Weight of the machine should be less than 4kg.
 * Machine should have the capacity to store minimum 4-5 objects to be sorted.
-*objects to sorted should be less than 2 sq cm.
+* objects to sorted should be less than 2 sq cm.
 
    
 ## Problem Definition Version 1.2
