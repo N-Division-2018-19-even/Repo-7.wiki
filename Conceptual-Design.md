@@ -35,9 +35,17 @@ Design a sorting machine which should operate automatically.the the machine shou
 
 ### Morphological Chart 
 
+![screenshot 8](https://user-images.githubusercontent.com/46934448/52658451-138dd800-2f21-11e9-845f-d9b6990aa690.png)
+
+### Concept Designs
+ 
+* Design 1 💡  
+![whatsapp image 2019-02-12 at 7 41 34 pm](https://user-images.githubusercontent.com/46952760/52658854-0cb39500-2f22-11e9-9473-8323d62381ed.jpeg)
 
 
 
+
+* Design 2 💡 
 
 
 
