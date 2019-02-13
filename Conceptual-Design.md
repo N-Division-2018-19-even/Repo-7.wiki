@@ -32,14 +32,17 @@ Design a sorting machine which should operate automatically.the the machine shou
 
 
 ### Functional Tree 
- 
+
+
+
 
 ### Glass Box Representation
 ![https://user-images.githubusercontent.com/46953818/52693872-fcd19a80-2f8d-11e9-8b5c-b984d5c76d23.png](https://user-images.githubusercontent.com/46953818/52693872-fcd19a80-2f8d-11e9-8b5c-b984d5c76d23.png)
 
 ### Morphological Chart 
 
-![screenshot 8](https://user-images.githubusercontent.com/46934448/52658451-138dd800-2f21-11e9-845f-d9b6990aa690.png)
+![screenshot 11](https://user-images.githubusercontent.com/46934448/52704049-bb4ce980-2fa5-11e9-9d74-e8b7e2f8a80c.png)
+
 
 ### Concept Designs
  
