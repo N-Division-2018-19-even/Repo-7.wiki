@@ -37,6 +37,7 @@ No.|Observation|Requirements|
 2. Storage must be provided to store the objects.
 3. Machine should of portable 
 4. Machine should be user friendly. 
+5. Use of standard parts.
 
 ### 1.2 Prioritize the identified design objectives 🔢 
 
