@@ -12,9 +12,10 @@ Design a sorting machine which should operate automatically.the the machine shou
 
 
 ### Main Functions of the system:
+* storing the objects.
+* Sensing the coloured object.
 * Sorting the object 
-* Notify if the object is not sensed
-* Notify after the sorting process is done 
+* Notifications for process completion and storage. 
 
 ### User Interaction - System Behavior Table
 | User Interaction | System Behavior|
