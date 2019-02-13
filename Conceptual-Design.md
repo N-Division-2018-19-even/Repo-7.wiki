@@ -33,7 +33,7 @@ Design a sorting machine which should operate automatically.the the machine shou
 
 ### Functional Tree 
 
-
+![screenshot 4](https://user-images.githubusercontent.com/46934448/52704278-37dfc800-2fa6-11e9-88d8-1944f3b726b6.png)
 
 
 ### Glass Box Representation
