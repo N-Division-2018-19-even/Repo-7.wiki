@@ -37,8 +37,10 @@ Design a sorting machine which should operate automatically.the the machine shou
 
 
 ### Glass Box Representation
-![https://user-images.githubusercontent.com/46953818/52693872-fcd19a80-2f8d-11e9-8b5c-b984d5c76d23.png](https://user-images.githubusercontent.com/46953818/52693872-fcd19a80-2f8d-11e9-8b5c-b984d5c76d23.png)
+ 
+![2019-02-13 3](https://user-images.githubusercontent.com/46953818/52704884-9b1e2a00-2fa7-11e9-991a-0b1e1e935748.png)
 
+ 
 ### Morphological Chart 
 
 ![screenshot 11](https://user-images.githubusercontent.com/46934448/52704049-bb4ce980-2fa5-11e9-9d74-e8b7e2f8a80c.png)
