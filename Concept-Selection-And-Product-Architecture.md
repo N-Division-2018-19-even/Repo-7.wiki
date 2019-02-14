@@ -20,16 +20,25 @@ Cost| 4 |
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|
 Portability|6|+|+|Dataum|+
-Storage|7|+|+|Dataum|+
+Storage|7|0|0|Dataum|0
 Automatic Working|8|0|0|Dataum|0
 User friendly|8|+|+|Dataum|+
 Use of Standard parts|5|-|+|Dataum|--
-Cost|4|+|-|Dataum|+
-+score||25|26|0|25|
--score||5|4|0|10|
-Total||20|22|0|15|
+Cost|4|0|0|Dataum|+
++score||14|19|0|18|
+-score||5|0|0|5|
+Total||9|19|0|13|
 
 The Best concept selected is: Design 2.
+
+## Justifications
+Design Idea no|Objective|Score given|Justification
+|-|-|-|-|
+|1|Portable|+|Design idea1 is easily portable than design idea 3|
+|1|Storage|0|It has same storage capacity as that of design idea 3|
+|1|Automatic working|0|All the parts in the design 1 are automatic as that of design 3|
+|1|User friendly|+|Since mechanism involved are simple compared to design 3|
+|1|Use of standard parts|-|There are not more standard parts used as that of design 3| 
 
 
 ### Sub-Systems Identified List
