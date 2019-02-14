@@ -25,7 +25,7 @@ Design a sorting machine which should operate automatically.the the machine shou
 
 | User Interaction | System Behavior|
 |------------------|----------------|
-|3. Remove the object  |1. Indicate the user using buzzer/LED|
+|1. Remove the object  |1. Indicate the user using buzzer/LED|
  
 | User Interaction | System Behavior|
 |------------------|----------------|   
@@ -61,10 +61,12 @@ Design a sorting machine which should operate automatically.the the machine shou
 ![whatsapp image 2019-02-14 at 10 51 31 pm](https://user-images.githubusercontent.com/46934448/52805877-9348ad80-30ad-11e9-8b37-ceabfef42d09.jpeg)
 
 * Design 2 💡 
-![whatsapp image 2019-02-14 at 10 59 04 pm](https://user-images.githubusercontent.com/46934448/52805732-41a02300-30ad-11e9-8168-7b492c1c49b7.jpeg)
+![img_20190215_010700](https://user-images.githubusercontent.com/46934448/52812883-84b6c200-30be-11e9-9dc1-9c142b131b59.jpg)
 
 * Design 3 💡
-![img20190213133815](https://user-images.githubusercontent.com/46953818/52696881-2f7f9100-2f96-11e9-8f83-64f753f2074f.jpg)
+![whatsapp image 2019-02-14 at 10 59 04 pm](https://user-images.githubusercontent.com/46934448/52805732-41a02300-30ad-11e9-8168-7b492c1c49b7.jpeg)
+
+
     
 * Design 4 💡 
 ![45360101-2efc5c00-b5ec-11e8-999b-d540d3c0b254](https://user-images.githubusercontent.com/46952760/52660827-8c436300-2f26-11e9-82a9-f3d92ce86529.jpg)
