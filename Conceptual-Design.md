@@ -22,12 +22,21 @@ Design a sorting machine which should operate automatically.the the machine shou
 |------------------|----------------|
 |1. Place the object|1. Store the object  |
 || 2.  Notify the object whether able to sort or not |
-|2. Remove the object  ||    
-|3. Restart the process| 1. Move the object |
+
+| User Interaction | System Behavior|
+|------------------|----------------|
+|3. Remove the object  |1. Indicate the user using buzzer/LED|
+ 
+| User Interaction | System Behavior|
+|------------------|----------------|   
+|1. Restart the process| 1. Move the object |
 || 2. sensing the object |
 || 3. Sort the object according to their color |
 || 4. Notify after the completion of process |
-|4. Receiving the sorted object|| 
+
+| User Interaction | System Behavior|
+|------------------|----------------|
+|1. Receiving the sorted object| indicating using LED| 
 
 
 
@@ -49,19 +58,13 @@ Design a sorting machine which should operate automatically.the the machine shou
 ### Concept Designs
  
 * Design 1 💡  
-![whatsapp image 2019-02-12 at 7 41 34 pm](https://user-images.githubusercontent.com/46952760/52658854-0cb39500-2f22-11e9-9473-8323d62381ed.jpeg)
-
-
-
+![whatsapp image 2019-02-14 at 10 51 31 pm](https://user-images.githubusercontent.com/46934448/52805877-9348ad80-30ad-11e9-8b37-ceabfef42d09.jpeg)
 
 * Design 2 💡 
-
-![img_20190213_001750](https://user-images.githubusercontent.com/46952760/52660206-3d48fe00-2f25-11e9-814d-7973fdc2a2b9.JPG)
-
+![whatsapp image 2019-02-14 at 10 59 04 pm](https://user-images.githubusercontent.com/46934448/52805732-41a02300-30ad-11e9-8168-7b492c1c49b7.jpeg)
 
 * Design 3 💡
 ![img20190213133815](https://user-images.githubusercontent.com/46953818/52696881-2f7f9100-2f96-11e9-8f83-64f753f2074f.jpg)
-
     
 * Design 4 💡 
 ![45360101-2efc5c00-b5ec-11e8-999b-d540d3c0b254](https://user-images.githubusercontent.com/46952760/52660827-8c436300-2f26-11e9-82a9-f3d92ce86529.jpg)
