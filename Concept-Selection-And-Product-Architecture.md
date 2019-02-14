@@ -58,8 +58,61 @@ with Sub-System 2 as their will be exchange of data about the amount of object p
 
 
 
+| | |      Sub System 2    | | |
+-|-|-|-|-|
+ -|Sub-System 1|Sub-System 3| Sub-System 4 | Sub-System 5 |
+Energy Interaction | ❎ | ❎ | ✅ | ❎ |
+data interaction | ✅ | ❎ | ❎ | ❎ |
+material interaction | ✅ | ❎ | ✅  | ❎ |
+spatial interaction | ✅ | ✅ | ❎ | ❎ |
+
+Explanation:-
 
 
 
+
+
+
+
+
+| | |      Sub System 3    | | |
+-|-|-|-|-|
+  -|Sub-System 1|Sub-System 2| Sub-System 4 | Sub-System 5 |
+energy interaction | ❎ | ❎ | ❎ | ❎ |
+data interaction | ❎ | ❎ | ✅  | ❎ |
+material interaction | ❎ | ✅ | ✅ | ❎ |
+spatial interaction | ❎ | ✅ | ✅ | ❎ |
+ 
+explanation:-
+
+
+
+
+
+
+
+| | |      Sub System 4    | | |
+-|-|-|-|-|
+ -|Sub-System 1|Sub-System 2| Sub-System 3 | Sub-System 5 |
+energy interaction | ❎ | ✅ | ✅  | ❎ |  
+data interaction | ❎ | ❎  | ✅ | ✅ |
+material interaction | ✅ | ✅  | ✅  | ❎ | 
+spatial interaction | ❎ | ✅  | ✅  | ❎ |
+
+explanation:- 
+
+
+
+
+
+
+
+| | |      Sub System 5    | | |
+-|-|-|-|-|
+ -|Sub-System 1|Sub-System 2| Sub-System 3 | Sub-System 4 |
+energy interaction | ❎  | ❎  | ❎ | ❎ |
+data interaction | ✅ | ❎ | ❎ | ✅ |
+material interaction | ❎  | ❎ | ❎ | ❎ |
+spatial interaction | ✅ | ❎ | ❎ | ❎  |
 
 
