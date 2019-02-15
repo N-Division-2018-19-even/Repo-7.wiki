@@ -23,11 +23,11 @@ Portability|6|+|+|Dataum|+
 Storage|7|0|0|Dataum|0
 Automatic Working|8|0|0|Dataum|0
 User friendly|8|+|+|Dataum|+
-Use of Standard parts|5|-|+|Dataum|--
-Cost|4|0|0|Dataum|+
-+score||14|19|0|18|
--score||5|0|0|5|
-Total||9|19|0|13|
+Use of Standard parts|5|-|+|Dataum|-
+Cost|4|+|0|Dataum|++
++score||19|19|0|22|
+-score||5|0|0|-4|
+Total||14|19|0|18|
 
 The Best concept selected is: Design 2.
 
@@ -39,6 +39,20 @@ Design Idea no|Objective|Score given|Justification
 |1|Automatic working|0|All the parts in the design 1 are automatic as that of design 3|
 |1|User friendly|+|Since mechanism involved are simple compared to design 3|
 |1|Use of standard parts|-|There are not more standard parts used as that of design 3| 
+|1|Cost|+|Since there are no more standard parts product cost is less|
+
+Design Idea no|Objective|Score given|Justification
+|-|-|-|-|
+|2|Portable|+|Design 2 is smaller than design 3. 2 is more portable|
+|2|storage|0|Design 2 has same storage capacity as that of design 3|
+|2|Automatic working|0|All the parts are automatic working as that of design 3|
+|2|User friendly|+|Since mechanism involved are simple compared to design 3|
+|2|Use of standard parts|+|There are more use of standard parts than design 3|
+|2|Cost|0|Materials used are similar to design 3,so the cost is approximately same|
+
+Design Idea no|Objective|Score given|Justification
+|-|-|-|-|
+
 
 
 ### Sub-Systems Identified List
