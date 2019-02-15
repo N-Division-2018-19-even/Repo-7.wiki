@@ -37,21 +37,38 @@ Design Idea no|Objective|Score given|Justification
 |1|Portable|+|Design idea1 is easily portable than datum|
 |1|Storage|0|It has same storage capacity as that of datum|
 |1|Automatic working|0|All the parts in the design 1 are automatic as that of datum|
-|1|User friendly|+|Since mechanism involved are simple compared to datum|
+|1|User friendly|+|Mechanism involved are simple compared to datum|
 |1|Use of standard parts|-|There are not more standard parts used as that of datum| 
-|1|Cost|+|Since there are no more standard parts product cost is less|
+|1|Cost|+|There are no more standard parts product cost is less|
 
 Design Idea no|Objective|Score given|Justification
 |-|-|-|-|
 |2|Portable|+|Design 2 is smaller and less complicated than datum. 2 is more portable|
 |2|storage|0|Design 2 has same storage capacity as that of datum|
 |2|Automatic working|0|All the parts are automatic working as that of datum|
-|2|User friendly|+|Since mechanism involved are simple compared to datum|
+|2|User friendly|+|Mechanism involved are simple compared to datum|
 |2|Use of standard parts|+|There are more use of standard parts than datum|
 |2|Cost|0|Materials used are similar to datum,so the cost is approximately same|
 
 Design Idea no|Objective|Score given|Justification
 |-|-|-|-|
+|3|Portable|0|It is less portable compared to other design|
+|3|Storage|0|It has same storage capacity like other designs|
+|3|Automatic working|0|All the parts are automatic|
+|3|User friendly|0|Less user friendly compared to other designs|
+|3|Use of standard parts|0|It has more standard parts used compared to design 1 and 4|
+|3|Cost|0|The cost is more compared to design 1 and 2 but approximately equal to design 2|
+
+
+Design Idea no|Objective|Score given|Justification
+|-|-|-|-|
+|4|Portable|+|Design is more simple than datum,so it is easily portable.|
+|4|Storage|0|It has same storage capacity like other designs|
+|4|Automatic working|0|All the parts are automatic|
+|4|User friendly|+|More user friendly compared to datum|
+|4|Use of standard parts|-|There are no more use of standard parts compared to datum|
+|4|Cost|++|The cost is very less compared to datum,due to simple design|
+
 
 
 
