@@ -34,21 +34,21 @@ The Best concept selected is: Design 2.
 ## Justifications
 Design Idea no|Objective|Score given|Justification
 |-|-|-|-|
-|1|Portable|+|Design idea1 is easily portable than design idea 3|
-|1|Storage|0|It has same storage capacity as that of design idea 3|
-|1|Automatic working|0|All the parts in the design 1 are automatic as that of design 3|
-|1|User friendly|+|Since mechanism involved are simple compared to design 3|
-|1|Use of standard parts|-|There are not more standard parts used as that of design 3| 
+|1|Portable|+|Design idea1 is easily portable than datum|
+|1|Storage|0|It has same storage capacity as that of datum|
+|1|Automatic working|0|All the parts in the design 1 are automatic as that of datum|
+|1|User friendly|+|Since mechanism involved are simple compared to datum|
+|1|Use of standard parts|-|There are not more standard parts used as that of datum| 
 |1|Cost|+|Since there are no more standard parts product cost is less|
 
 Design Idea no|Objective|Score given|Justification
 |-|-|-|-|
-|2|Portable|+|Design 2 is smaller than design 3. 2 is more portable|
-|2|storage|0|Design 2 has same storage capacity as that of design 3|
-|2|Automatic working|0|All the parts are automatic working as that of design 3|
-|2|User friendly|+|Since mechanism involved are simple compared to design 3|
-|2|Use of standard parts|+|There are more use of standard parts than design 3|
-|2|Cost|0|Materials used are similar to design 3,so the cost is approximately same|
+|2|Portable|+|Design 2 is smaller and less complicated than datum. 2 is more portable|
+|2|storage|0|Design 2 has same storage capacity as that of datum|
+|2|Automatic working|0|All the parts are automatic working as that of datum|
+|2|User friendly|+|Since mechanism involved are simple compared to datum|
+|2|Use of standard parts|+|There are more use of standard parts than datum|
+|2|Cost|0|Materials used are similar to datum,so the cost is approximately same|
 
 Design Idea no|Objective|Score given|Justification
 |-|-|-|-|
