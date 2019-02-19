@@ -58,7 +58,7 @@ Design a sorting machine which should operate automatically.the the machine shou
 ### Concept Designs
  
 * Design 1 💡  
-![whatsapp image 2019-02-14 at 10 51 31 pm](https://user-images.githubusercontent.com/46934448/52805877-9348ad80-30ad-11e9-8b37-ceabfef42d09.jpeg)
+![img_20190219_215123](https://user-images.githubusercontent.com/46952760/53030638-38d69500-3491-11e9-86cb-1725fa69f868.jpg)
 
 * Design 2 💡 
 ![img_20190215_010700](https://user-images.githubusercontent.com/46934448/52812883-84b6c200-30be-11e9-9dc1-9c142b131b59.jpg)
