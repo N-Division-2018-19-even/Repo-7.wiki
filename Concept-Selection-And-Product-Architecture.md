@@ -34,8 +34,7 @@ Design Idea no|Objective|Score given|Justification
 |1|Portable|+|Design idea1 is easily portable than datum|
 |1|Storage|0|It has same storage capacity as that of datum|
 |1|Automatic working|0|All the parts in the design 1 are automatic as that of datum|
-|1|User friendly|+|Mechanism involved are simple compared to datum|
-|1|Use of standard parts|-|There are not more standard parts used as that of datum| 
+|1|User friendly|+|Mechanism involved are simple compared to datum| 
 |1|Cost|+|There are no more standard parts product cost is less|
 
 Design Idea no|Objective|Score given|Justification
