@@ -95,17 +95,13 @@ with Sub-System 2 as their will be exchange of data about the amount of object p
 | | |      Sub System 2    | | |
 -|-|-|-|-|
  -|Sub-System 1|Sub-System 3| Sub-System 4 | Sub-System 5 |
-Energy Interaction | ❎ | ❎ | ✅ | ❎ |
+Energy Interaction | ❎ | ❎ | ❎  | ❎ |
 data interaction | ✅ | ❎ | ❎ | ❎ |
 material interaction | ✅ | ❎ | ✅  | ❎ |
 spatial interaction | ✅ | ✅ | ❎ | ❎ |
 
 Explanation:-
-
-
-
-
-
+The sub-system 2 has data interaction with sub-system 1 as the information of the object from the storage is needed to be send. The system also has material interaction with sub-system 1 & 4 as the object is picked form the storage and forwarded  for the sorting process. spatial interaction is also their as system 1&3 are connected with each other.
 
 
 
