@@ -4,7 +4,6 @@
 * Storage
 * Portability
 * User friendly
-* Use of standard parts
 * Cost
 
 Objectives| Weightage |
@@ -13,7 +12,6 @@ Portability| 6 |
 Storage| 7 |
 Automatic working| 8 |
 User friendly| 8 |
-Use of Standard parts| 5 |
 Cost| 4 |
 
 ## PUGH Chart
@@ -23,7 +21,6 @@ Portability|6|0|+|Dataum|+
 Storage|7|0|0|Dataum|0
 Automatic Working|8|0|0|Dataum|0
 User friendly|8|+|+|Dataum|+
-Use of Standard parts|5|0|+|Dataum|-
 Cost|4|0|0|Dataum|++
 +score||8|19|0|22|
 -score||0|0|0|-4|
@@ -47,7 +44,6 @@ Design Idea no|Objective|Score given|Justification
 |2|storage|0|Design 2 has same storage capacity as that of datum|
 |2|Automatic working|0|All the parts are automatic working as that of datum|
 |2|User friendly|+|Mechanism involved are simple compared to datum|
-|2|Use of standard parts|+|There are more use of standard parts than datum|
 |2|Cost|0|Materials used are similar to datum,so the cost is approximately same|
 
 Design Idea no|Objective|Score given|Justification
@@ -56,7 +52,6 @@ Design Idea no|Objective|Score given|Justification
 |3|Storage|0|It has same storage capacity like other designs|
 |3|Automatic working|0|All the parts are automatic|
 |3|User friendly|0|Less user friendly compared to other designs|
-|3|Use of standard parts|0|It has more standard parts used compared to design 1 and 4|
 |3|Cost|0|The cost is more compared to design 1 and 2 but approximately equal to design 2|
 
 
@@ -66,7 +61,6 @@ Design Idea no|Objective|Score given|Justification
 |4|Storage|0|It has same storage capacity like other designs|
 |4|Automatic working|0|All the parts are automatic|
 |4|User friendly|+|More user friendly compared to datum|
-|4|Use of standard parts|-|There are no more use of standard parts compared to datum|
 |4|Cost|++|The cost is very less compared to datum,due to simple design|
 
 
