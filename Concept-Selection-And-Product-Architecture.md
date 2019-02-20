@@ -31,19 +31,19 @@ The Best concept selected is: Design 2.
 ## Justifications
 Design Idea no|Objective|Score given|Justification
 |-|-|-|-|
-|1|Portable|+|Design idea1 is easily portable than datum|
+|1|Portable|0|Design idea1 is easily portable as that of  datum|
 |1|Storage|0|It has same storage capacity as that of datum|
-|1|Automatic working|0|All the parts in the design 1 are automatic as that of datum|
-|1|User friendly|+|Mechanism involved are simple compared to datum| 
-|1|Cost|+|There are no more standard parts product cost is less|
+|1|Automatic working|-|It involves some manual interaction with arm(crane)|
+|1|User friendly|0|Mechanism involved are similar compared to datum| 
+|1|Cost|-|It involves some complex parts.|
 
 Design Idea no|Objective|Score given|Justification
 |-|-|-|-|
-|2|Portable|+|Design 2 is smaller and less complicated than datum. 2 is more portable|
+|2|Portable|0|Design 2 is smaller and less complicated than datum. 2 is more portable|
 |2|storage|0|Design 2 has same storage capacity as that of datum|
 |2|Automatic working|0|All the parts are automatic working as that of datum|
 |2|User friendly|+|Mechanism involved are simple compared to datum|
-|2|Cost|0|Materials used are similar to datum,so the cost is approximately same|
+|2|Cost|+|Materials used and mechanisms are less complex compared to datum.|
 
 Design Idea no|Objective|Score given|Justification
 |-|-|-|-|
@@ -51,7 +51,7 @@ Design Idea no|Objective|Score given|Justification
 |3|Storage|0|It has same storage capacity like other designs|
 |3|Automatic working|0|All the parts are automatic|
 |3|User friendly|0|Less user friendly compared to other designs|
-|3|Cost|0|The cost is more compared to design 1 and 2 but approximately equal to design 2|
+|3|Cost|0|The cost is more compared to design 2 and 4|
 
 
 Design Idea no|Objective|Score given|Justification
@@ -60,7 +60,7 @@ Design Idea no|Objective|Score given|Justification
 |4|Storage|0|It has same storage capacity like other designs|
 |4|Automatic working|0|All the parts are automatic|
 |4|User friendly|+|More user friendly compared to datum|
-|4|Cost|++|The cost is very less compared to datum,due to simple design|
+|4|Cost|+|The cost is very less compared to datum,due to simple design|
 
 
 
