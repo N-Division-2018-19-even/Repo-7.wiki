@@ -73,7 +73,7 @@ Sl. No. | Sub System Name|
 2 | Place object from storage|
 3 | Sensing |
 4 | Sorting |
-5 | Display/Notify|
+
 
 
 
