@@ -26,7 +26,7 @@ Cost|4|-|+|Dataum|+
 -score||12|0|0|0|
 Total||-12|12|0|18|
 
-The Best concept selected is: Design 2.
+The Best concept selected is: Design 4.
 
 ## Justifications
 Design Idea no|Objective|Score given|Justification
