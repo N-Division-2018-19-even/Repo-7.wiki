@@ -77,13 +77,13 @@ Sl. No. | Sub System Name|
 
 
 
-| | |      Sub System 1    | | |
--|-|-|-|-|
- -|Sub-System 2|Sub-System 3| Sub-System 4 | Sub-System 5 |
-Energy Interaction | ❎   | ❎  | ❎  | ✅  |
-Data Interaction | ✅  | ❎ | ❎ | ❎ |
-Material Interaction | ✅  | ❎ | ❎ | ❎ |
-Spatial Interaction | ✅  | ❎ | ❎ | ❎ |
+| | |      Sub System 1    | | 
+-|-|-|-|
+ -|Sub-System 2|Sub-System 3| Sub-System 4 | 
+Energy Interaction | ❎   | ❎  | ❎  | 
+Data Interaction | ✅  | ❎ | ❎ | 
+Material Interaction | ✅  | ❎ | ❎ | 
+Spatial Interaction | ✅  | ❎ | ❎ | 
  
 Explanation:-
 Sub-System 1 has  data interaction, material interaction as well as spatial interaction 
@@ -91,57 +91,51 @@ with Sub-System 2 as their will be exchange of data about the amount of object p
 
 
 
-| | |      Sub System 2    | | |
--|-|-|-|-|
- -|Sub-System 1|Sub-System 3| Sub-System 4 | Sub-System 5 |
-Energy Interaction | ❎ | ❎ | ❎  | ❎ |
-data interaction | ✅ | ❎ | ❎ | ❎ |
-material interaction | ✅ | ❎ | ✅  | ❎ |
-spatial interaction | ✅ | ✅ | ❎ | ❎ |
+| | |      Sub System 2    | | 
+-|-|-|-|
+ -|Sub-System 1|Sub-System 3| Sub-System 4 |
+Energy Interaction | ❎ | ❎ | ❎  | 
+data interaction | ✅ | ❎ | ❎ | 
+material interaction | ✅ | ❎ | ✅  | 
+spatial interaction | ✅ | ✅ | ❎ |
 
 Explanation:-
 The sub-system 2 has data interaction with sub-system 1 as the information of the object from the storage is needed to be send. The system also has material interaction with sub-system 1 & 4 as the object is picked form the storage and forwarded  for the sorting process. spatial interaction is also their as system 1&3 are connected with each other.
 
 
 
-| | |      Sub System 3    | | |
--|-|-|-|-|
-  -|Sub-System 1|Sub-System 2| Sub-System 4 | Sub-System 5 |
-energy interaction | ❎ | ❎ | ❎ | ❎ |
-data interaction | ❎ | ❎ | ✅  | ❎ |
-material interaction | ❎ | ✅ | ✅ | ❎ |
-spatial interaction | ❎ | ✅ | ✅ | ❎ |
+| | |      Sub System 3    | | 
+-|-|-|-|
+  -|Sub-System 1|Sub-System 2| Sub-System 4 | 
+energy interaction | ❎ | ❎ | ❎ | 
+data interaction | ❎ | ❎ | ✅  | 
+material interaction | ❎ | ✅ | ✅ |
+spatial interaction | ❎ | ✅ | ✅ | 
  
-explanation:-
+Explanation:-
+Sub-system 3 has data interaction with sub-system 4 as data is sent by  sub-system 3 to sub-system 4 for the process of sorting.The sub-system 3 has material interaction with sub-system 2&3 as the object is passed through sub-system 2and then through 4.There is spatial interaction with sub-system with 2&4. 
 
 
 
 
 
 
+| | |      Sub System 4    | | 
+-|-|-|-|
+ -|Sub-System 1|Sub-System 2| Sub-System 3 |
+energy interaction | ❎ | ❎  | ❎   |   
+data interaction | ❎ | ❎  | ✅ | 
+material interaction | ✅ | ✅  | ✅  |  
+spatial interaction | ❎ | ✅  | ✅  | 
 
-| | |      Sub System 4    | | |
--|-|-|-|-|
- -|Sub-System 1|Sub-System 2| Sub-System 3 | Sub-System 5 |
-energy interaction | ❎ | ✅ | ✅  | ❎ |  
-data interaction | ❎ | ❎  | ✅ | ✅ |
-material interaction | ✅ | ✅  | ✅  | ❎ | 
-spatial interaction | ❎ | ✅  | ✅  | ❎ |
+Explanation:- 
 
-explanation:- 
-
-
-
-
+The sub-system 4 has data interaction with sub-sytem 3 it also has material interaction with 
+sub-system 1,2 & 3 as the object is taken from the storage and then moved on the conveyor for the sensing and sorting porcess.
 
 
 
-| | |      Sub System 5    | | |
--|-|-|-|-|
- -|Sub-System 1|Sub-System 2| Sub-System 3 | Sub-System 4 |
-energy interaction | ❎  | ❎  | ❎ | ❎ |
-data interaction | ✅ | ❎ | ❎ | ✅ |
-material interaction | ❎  | ❎ | ❎ | ❎ |
-spatial interaction | ✅ | ❎ | ❎ | ❎  |
+
+
 
 
