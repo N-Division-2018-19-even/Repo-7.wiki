@@ -19,15 +19,15 @@ Cost| 4 |
 ## PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 -|-|-|-|-|-|
-Portability|6|+|+|Dataum|+
+Portability|6|0|+|Dataum|+
 Storage|7|0|0|Dataum|0
 Automatic Working|8|0|0|Dataum|0
 User friendly|8|+|+|Dataum|+
-Use of Standard parts|5|-|+|Dataum|-
-Cost|4|+|0|Dataum|++
-+score||19|19|0|22|
--score||5|0|0|-4|
-Total||14|19|0|18|
+Use of Standard parts|5|0|+|Dataum|-
+Cost|4|0|0|Dataum|++
++score||8|19|0|22|
+-score||0|0|0|-4|
+Total||8|19|0|18|
 
 The Best concept selected is: Design 2.
 
