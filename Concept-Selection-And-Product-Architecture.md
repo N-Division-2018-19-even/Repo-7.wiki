@@ -123,7 +123,7 @@ Sub-system 3 has data interaction with sub-system 4 as data is sent by  sub-syst
 | | |      Sub System 4    | | 
 -|-|-|-|
  -|Sub-System 1|Sub-System 2| Sub-System 3 |
-energy interaction | ❎ | ❎  | ❎   |   
+energy interaction | ❎ | ❎  | ❎  |   
 data interaction | ❎ | ❎  | ✅ | 
 material interaction | ✅ | ✅  | ✅  |  
 spatial interaction | ❎ | ✅  | ✅  | 
