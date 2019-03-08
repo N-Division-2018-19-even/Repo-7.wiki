@@ -71,8 +71,8 @@ Sl. No. | Sub System Name|
 --------|----------------|
 1 | Storage of the object|
 2 | Place object from storage|
-3 | Sensing |
-4 | Sorting |
+3 | Sensing & Sorting |
+4 | motion of the circular disc according to the colour detected  |
 
 
 
