@@ -7,6 +7,7 @@
 
 
 ### **CIRCUIT DIAGRAM**
+![Screenshot (25)](https://user-images.githubusercontent.com/46934448/56862213-1cd9fd00-69c6-11e9-92d9-a56c8af52a4e.png)
 
 
 ### **BOM**
@@ -29,6 +30,7 @@
 
 
 ### **CIRCUIT DIAGRAM**
+![Screenshot (24)](https://user-images.githubusercontent.com/46934448/56862232-56ab0380-69c6-11e9-9f46-d3bccacb0b83.png)
 
 
 
