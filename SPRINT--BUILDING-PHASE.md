@@ -7,6 +7,7 @@ Acrylic sheet of required dimensions was cut using laser cutting machine.The arc
 ## INTERACTION:
 This Sub-System shares material interaction ,spatial interaction with sub-system 1.
 
-## IMAGE OF SUB-SYSTEM 2:
+## IMAGE OF SUB-SYSTEM :
+![Screenshot_20190428_150438](https://user-images.githubusercontent.com/46934448/56862545-b951ce80-69c9-11e9-9fa5-a67c6d258170.jpg)
 
 
