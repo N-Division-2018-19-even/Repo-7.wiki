@@ -3,6 +3,7 @@
 ![Screenshot (19)](https://user-images.githubusercontent.com/46934448/56782574-5adbf300-6805-11e9-9f76-acb3d7b27d0e.png))
 
 ### **FLOW CHART**
+![Screenshot (19)](https://user-images.githubusercontent.com/46933574/56966587-05914000-6b7d-11e9-97d2-29c793b00a27.png)
 
 
 
