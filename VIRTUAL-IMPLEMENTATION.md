@@ -12,13 +12,13 @@
 
 
 ### **BOM**
-Objectives| Weightage |
+Objectives|Weightage|
 -|-|
-Portability| 6 |
-Storage| 7 |
-Automatic working| 8 |
-User friendly| 8 |
-Cost| 4 |
+Portability|6|
+Storage|7|
+Automatic working|8|
+User friendly|8|
+Cost|4|
 
 SL.NO|Part  Name|Material with which the part is made|Description about part|Quantity required|
 
