@@ -12,16 +12,7 @@
 
 
 ### **BOM**
-Objectives|Weightage|fjkewjbfjkew
--|-|fjkewjbfjkew
-Portability|6|fjkewjbfjkew
-Storage|7|fjkewjbfjkew
-Automatic working|8|fjkewjbfjkew
-User friendly|8|fjkewjbfjkew
-Cost|4|fjkewjbfjkew
-
-SL.NO|Part  Name|Material with which the part is made|Description about part|Quantity required|
-
+SL.NO|Part  Name|Material with which the part is made|Description about part|Quantity required
 
 
 
