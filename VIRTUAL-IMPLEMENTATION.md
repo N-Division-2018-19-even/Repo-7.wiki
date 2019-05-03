@@ -13,6 +13,7 @@
 
 ### **BOM**
 SL.NO | Part Name | Material with which the part is made | Description about part | Quantity required |
+SL.NO | Part Name | Material with which the part is made | Description about part | Quantity required |
 
 
 
