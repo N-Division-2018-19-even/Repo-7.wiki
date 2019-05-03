@@ -12,6 +12,27 @@
 
 
 ### **BOM**
+Objectives| Weightage |
+-|-|
+Portability| 6 |
+Storage| 7 |
+Automatic working| 8 |
+User friendly| 8 |
+Cost| 4 |
+
+   SL.NO|Part  Name|Material with which the part is made|Description about part|Quantity required|
+1.|Jumper Wires|--------------|	Male to Male and Female to Female|15|
+2.|Tube (pipe)|	Plastic|4 cm diameter,1.5 feet long|1|
+3.|Adhesive|---------------|-------------------|1|
+4.|Acrylic sheet disc|---------------|11 cm radius| 1|
+5.|Cutter|---------------|----------------|1|
+6.|Container|Paper cups|4cm diameter|4|			
+8.|RGB Colour  sensor|--------------|----------------|	1|
+9.|Stand (frame holder)|metal|----------------|	4|
+10.|LED / Buzzer|-------------------|----------------------	1|
+11.|Servo motor|--------------|14 gm_cm,180 Degree|1|
+
+
 
 
 ## **SUBSYSTEM 2 (ARC)**
