@@ -12,7 +12,7 @@
 
 
 ### **BOM**
-Objectives|Weightage|fjkewjbfjkew
+Objectives|Weightage|fjkewjbfjkew|
 -|-|
 Portability|6|
 Storage|7|
