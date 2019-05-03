@@ -48,3 +48,11 @@ SL.NO|Part name|with which the part is made| Description about part|Quantity req
 
 
 ### **BOM**
+SL.NO|Part  Name|Material with which the part is made|Description about part|Quantity required
+-|-|-|-|-
+1.|Arduino Mega 2560|-|-|1
+2.|Jumper Wires|-|Male to Male and Female to Female|10
+3.|Acrylic sheet|-|(8x8)cm|2
+4.|Micro Servo motor|-|5 gm_cm,180 Degree|1
+5.|Tube (pipe)|Plastic|4 cm diameter,1.5 feet long|1
+6.|Bottle cap|Plastic|2.8 cm diameter|9 (3 caps each colour)
