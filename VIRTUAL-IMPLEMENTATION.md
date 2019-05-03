@@ -12,8 +12,8 @@
 
 
 ### **BOM**
-SL.NO | Part Name | Material with which the part is made |
-SL.NO | Part Name | Material with which the part is made | 
+SL.NO | Part Name | 
+SL.NO | Part Name |  
 
 
 
