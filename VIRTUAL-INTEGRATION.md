@@ -3,6 +3,8 @@
 
 
 ## **FLOW CHART OF ENTIRE SYSTEM**
+![Screenshot (21)](https://user-images.githubusercontent.com/46933574/57322603-89b96980-7121-11e9-8083-d2fbff80e1f3.png)
+
 
 
 
