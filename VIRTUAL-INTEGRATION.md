@@ -24,3 +24,10 @@ SL.NO|Part name|with which the part is made| Description about part|Quantity req
 8.|Stand frame holder|metal|-|4
 9.|LED OR Buzzer|-|-|1
 10.|Servo motor|-|14 gm_cm,180 Degree|1
+11.|Arduino Mega 2560|-|-|1
+12.|Jumper Wires|-|Male to Male and Female to Female|10
+13.|Acrylic sheet|-|(8x8)cm|2
+14.|Micro Servo motor|-|5 gm_cm,180 Degree|1
+15.|Tube (pipe)|Plastic|4 cm diameter,1.5 feet long|1
+16.|Bottle cap|Plastic|2.8 cm diameter|9 (3 caps each colour)
+
