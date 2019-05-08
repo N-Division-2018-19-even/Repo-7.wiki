@@ -79,7 +79,7 @@ Design a sorting machine which should operate automatically.the the machine shou
       
 ## Problem Definition Version 1.3
 
-Design a sorting machine which should operate automatically.the the machine should have a storage facility.Machine should be handled by users above age 15,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted.After the sorting process is completed,the object must go in to the assigned container.
+Design a sorting machine which should operate automatically.the the machine should have a storage facility.Machine should be handled by users above age 15,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 5-6 objects to be sorted.After the sorting process is completed,the object must go in to the assigned container.
 
  
 
