@@ -55,7 +55,7 @@ User friendly | 1 | 0 |******|1
 
 ## Problem Definition Version 1.1 📓 
 
-Design a user friendly sorting machine which should operate automatically.The machine should have a storage facility and must be durable.Machine should be handled by users above age 15,with a conveyor belt to move the objects.
+Design a user friendly sorting machine which should operate automatically.The machine should have a storage facility and must be durable.Machine should be handled by users above age 15.
 
 ### Identify The Constraints 
 * The cost of the machine should be less rhan Rs 4000/-
@@ -67,7 +67,7 @@ Design a user friendly sorting machine which should operate automatically.The ma
    
 ## Problem Definition Version 1.2
 
-Design a sorting machine which should operate automatically.the the machine should have a storage facility,Machine should be handled by users above age 15,with a conveyor belt to move the objects,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted,objects to sorted should be less than 2 sq cm..
+Design a sorting machine which should operate automatically.the the machine should have a storage facility,Machine should be handled by users above age 15,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted,objects to sorted should be less than 2 sq cm..
 
 ### Establish Functions 
 
@@ -76,11 +76,10 @@ Design a sorting machine which should operate automatically.the the machine shou
 * Sorting of the material based on color.  
 * Machine must give notification after completion of sorting.
 * After sorting objects based on colour are placed in respective assigned container.
-* Notify if the output storage container is full.
       
 ## Problem Definition Version 1.3
 
-Design a sorting machine which should operate automatically.the the machine should have a storage facility.Machine should be handled by users above age 15,with a conveyor belt to move the objects,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted.After the sorting process is completed,the object must go in to the assigned container and give the notification once the entire process is completed also notify if the output storage container is full.
+Design a sorting machine which should operate automatically.the the machine should have a storage facility.Machine should be handled by users above age 15,and the machine must cost within Rs 4000/- of size within(2 * 2 * 2)ft ,weight less than 4kg and should have the capacity to store minimum 4-5 objects to be sorted.After the sorting process is completed,the object must go in to the assigned container and give the notification once the entire process is completed also notify if the output storage container is full.
 
  
 
