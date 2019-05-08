@@ -10,7 +10,7 @@ Objectives| Weightage |
 -|-|
 Portability| 6 |
 Storage| 7 |
-Automatic working| 8 |
+Automatic working| 8 |## ### 
 User friendly| 8 |
 Cost| 4 |
 
